@@ -1,0 +1,11 @@
+pandas
+langchain
+langchain-groq
+langchain-experimental
+langchain-community
+streamlit
+python-dotenv
+matplotlib
+seaborn
+openpyxl
+pytest
